@@ -1,0 +1,553 @@
+2026-05-05 22:53:23,406 [INFO] ====== WebDriver manager ======
+2026-05-05 22:53:24,050 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:53:24,427 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:53:24,898 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:53:25,952 [INFO] [START] TC-003-001 | user=student | expected='Required'
+2026-05-05 22:53:32,681 [INFO] [PASS]  TC-003-001
+2026-05-05 22:53:34,763 [INFO] ====== WebDriver manager ======
+2026-05-05 22:53:35,315 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:53:35,563 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:53:35,861 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:53:36,916 [INFO] [START] TC-003-002 | user=student | expected='Invalid login, please try again'
+2026-05-05 22:53:45,119 [INFO] [PASS]  TC-003-002
+2026-05-05 22:53:52,045 [INFO] ====== WebDriver manager ======
+2026-05-05 22:53:52,633 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:53:54,070 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:53:54,329 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:53:55,388 [INFO] [START] TC-003-001 | user=student | expected='Required'
+2026-05-05 22:54:02,568 [INFO] [PASS]  TC-003-001
+2026-05-05 22:54:04,735 [INFO] ====== WebDriver manager ======
+2026-05-05 22:54:05,342 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:54:05,638 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:54:05,929 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:54:07,029 [INFO] [START] TC-003-002 | user=student | expected='Invalid login, please try again'
+2026-05-05 22:54:15,118 [INFO] [PASS]  TC-003-002
+2026-05-05 22:54:45,307 [INFO] ====== WebDriver manager ======
+2026-05-05 22:54:45,915 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:54:46,171 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:54:46,470 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:54:47,561 [INFO] [START] TC-003-001 | user=student | expected='Required'
+2026-05-05 22:54:54,378 [INFO] [PASS]  TC-003-001
+2026-05-05 22:54:56,490 [INFO] ====== WebDriver manager ======
+2026-05-05 22:54:57,070 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:54:57,416 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:54:57,645 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:54:58,723 [INFO] [START] TC-003-002 | user=student | expected='Required'
+2026-05-05 22:55:07,238 [INFO] [PASS]  TC-003-002
+2026-05-05 22:55:09,402 [INFO] ====== WebDriver manager ======
+2026-05-05 22:55:10,090 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:55:11,260 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:55:11,515 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:55:12,581 [INFO] [START] TC-003-003 | user=student | expected='Required'
+2026-05-05 22:55:19,557 [INFO] [PASS]  TC-003-003
+2026-05-05 22:55:21,645 [INFO] ====== WebDriver manager ======
+2026-05-05 22:55:22,185 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:55:22,454 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:55:22,701 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:55:23,810 [INFO] [START] TC-003-004 | user=student | expected='Invalid login, please try again'
+2026-05-05 22:55:31,393 [INFO] [PASS]  TC-003-004
+2026-05-05 22:56:46,504 [INFO] ====== WebDriver manager ======
+2026-05-05 22:56:47,197 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:56:47,447 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:56:47,689 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:56:48,734 [INFO] [START] TC-003-001 | user=student | expected='Required'
+2026-05-05 22:56:56,595 [INFO] [PASS]  TC-003-001
+2026-05-05 22:56:58,747 [INFO] ====== WebDriver manager ======
+2026-05-05 22:56:59,327 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:56:59,584 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:56:59,833 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:57:00,898 [INFO] [START] TC-003-002 | user=student | expected='Required'
+2026-05-05 22:57:09,668 [INFO] [PASS]  TC-003-002
+2026-05-05 22:57:11,761 [INFO] ====== WebDriver manager ======
+2026-05-05 22:57:12,572 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:57:12,969 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:57:13,243 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:57:14,253 [INFO] [START] TC-003-003 | user=student | expected='Required'
+2026-05-05 22:57:21,624 [INFO] [PASS]  TC-003-003
+2026-05-05 22:57:23,775 [INFO] ====== WebDriver manager ======
+2026-05-05 22:57:24,377 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:57:24,768 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:57:25,110 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:57:26,265 [INFO] [START] TC-003-004 | user=student | expected='These passwords do not match'
+2026-05-05 22:57:34,539 [INFO] [PASS]  TC-003-004
+2026-05-05 22:57:36,637 [INFO] ====== WebDriver manager ======
+2026-05-05 22:57:37,248 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:57:37,503 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:57:37,792 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:57:38,832 [INFO] [START] TC-003-005 | user=student | expected='Invalid login, please try again'
+2026-05-05 22:57:46,956 [INFO] [PASS]  TC-003-005
+2026-05-05 22:58:24,683 [INFO] ====== WebDriver manager ======
+2026-05-05 22:58:25,261 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:58:25,645 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:58:25,903 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:58:26,951 [INFO] [START] TC-003-001 | user=student | expected='Required'
+2026-05-05 22:58:34,540 [INFO] [PASS]  TC-003-001
+2026-05-05 22:58:36,671 [INFO] ====== WebDriver manager ======
+2026-05-05 22:58:37,305 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:58:37,546 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:58:37,817 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:58:38,926 [INFO] [START] TC-003-002 | user=student | expected='Required'
+2026-05-05 22:58:46,289 [INFO] [PASS]  TC-003-002
+2026-05-05 22:58:48,450 [INFO] ====== WebDriver manager ======
+2026-05-05 22:58:49,047 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:58:49,289 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:58:49,536 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:58:50,528 [INFO] [START] TC-003-003 | user=student | expected='Required'
+2026-05-05 22:58:57,685 [INFO] [PASS]  TC-003-003
+2026-05-05 22:58:59,832 [INFO] ====== WebDriver manager ======
+2026-05-05 22:59:00,377 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:59:00,678 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:59:01,039 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:59:02,056 [INFO] [START] TC-003-004 | user=student | expected='These passwords do not match'
+2026-05-05 22:59:10,633 [INFO] [PASS]  TC-003-004
+2026-05-05 22:59:12,726 [INFO] ====== WebDriver manager ======
+2026-05-05 22:59:13,334 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:59:13,590 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:59:13,842 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:59:14,906 [INFO] [START] TC-003-005 | user=student | expected='Invalid login, please try again'
+2026-05-05 22:59:22,616 [INFO] [PASS]  TC-003-005
+2026-05-05 22:59:24,720 [INFO] ====== WebDriver manager ======
+2026-05-05 22:59:25,369 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:59:25,640 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:59:25,924 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:59:26,999 [INFO] [START] TC-003-006 | user=student | expected='These passwords do not match'
+2026-05-05 22:59:35,243 [INFO] [PASS]  TC-003-006
+2026-05-05 22:59:37,328 [INFO] ====== WebDriver manager ======
+2026-05-05 22:59:37,911 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:59:38,222 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 22:59:38,495 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 22:59:39,556 [INFO] [START] TC-003-007 | user=student | expected='These passwords do not match'
+2026-05-05 22:59:46,626 [ERROR] [FAIL]  TC-003-007 | 'These passwords do not match' not found in 'Skip to main content\nHome\nDashboard\nMy courses\nToggle search input\nPreferences\nChange password\nBarbara Gardner\nMessage\nChange password\nChange password\nUsername\nstudent\nCurrent password\nInvalid login, please try again\nNew password\nNew password (again)\nLog out all other browser sessions\nRequired' : Expected error message was not found for test case: TC-003-007
+2026-05-05 23:01:09,139 [INFO] ====== WebDriver manager ======
+2026-05-05 23:01:09,716 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:01:09,965 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:01:10,218 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:01:11,689 [INFO] ====== WebDriver manager ======
+2026-05-05 23:01:12,322 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:01:12,559 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:01:12,813 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:02:57,886 [INFO] ====== WebDriver manager ======
+2026-05-05 23:02:58,460 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:02:58,749 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:02:59,048 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:03:00,069 [INFO] [START] TC-003-001 | user=student | expected='Required'
+2026-05-05 23:03:09,778 [INFO] [PASS]  TC-003-001
+2026-05-05 23:03:11,919 [INFO] ====== WebDriver manager ======
+2026-05-05 23:03:12,540 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:03:12,801 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:03:13,057 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:03:14,124 [INFO] [START] TC-003-002 | user=student | expected='Required'
+2026-05-05 23:03:21,357 [INFO] [PASS]  TC-003-002
+2026-05-05 23:03:23,469 [INFO] ====== WebDriver manager ======
+2026-05-05 23:03:24,039 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:03:24,366 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:03:24,635 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:03:25,740 [INFO] [START] TC-003-003 | user=student | expected='Required'
+2026-05-05 23:03:34,038 [INFO] [PASS]  TC-003-003
+2026-05-05 23:03:36,138 [INFO] ====== WebDriver manager ======
+2026-05-05 23:03:36,746 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:03:36,983 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:03:37,364 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:03:38,407 [INFO] [START] TC-003-004 | user=student | expected='These passwords do not match'
+2026-05-05 23:03:46,492 [INFO] [PASS]  TC-003-004
+2026-05-05 23:03:48,638 [INFO] ====== WebDriver manager ======
+2026-05-05 23:03:49,330 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:03:49,611 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:03:49,861 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:03:50,913 [INFO] [START] TC-003-005 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:03:58,696 [INFO] [PASS]  TC-003-005
+2026-05-05 23:04:00,803 [INFO] ====== WebDriver manager ======
+2026-05-05 23:04:01,382 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:04:01,656 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:04:02,802 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:04:03,872 [INFO] [START] TC-003-006 | user=student | expected='These passwords do not match'
+2026-05-05 23:04:13,324 [INFO] [PASS]  TC-003-006
+2026-05-05 23:04:15,551 [INFO] ====== WebDriver manager ======
+2026-05-05 23:04:16,125 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:04:16,377 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:04:16,652 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:04:17,733 [INFO] [START] TC-003-007 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:04:25,691 [INFO] [PASS]  TC-003-007
+2026-05-05 23:04:27,801 [INFO] ====== WebDriver manager ======
+2026-05-05 23:04:28,374 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:04:28,610 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:04:28,858 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:04:29,920 [INFO] [START] TC-003-008 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:04:39,793 [INFO] [PASS]  TC-003-008
+2026-05-05 23:04:41,897 [INFO] ====== WebDriver manager ======
+2026-05-05 23:04:42,474 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:04:42,737 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:04:43,047 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:04:44,101 [INFO] [START] TC-003-009 | user=student | expected='Required'
+2026-05-05 23:04:51,504 [INFO] [PASS]  TC-003-009
+2026-05-05 23:04:53,640 [INFO] ====== WebDriver manager ======
+2026-05-05 23:04:54,276 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:04:54,688 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:04:54,930 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:04:56,071 [INFO] [START] TC-003-010 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:05:03,957 [ERROR] [FAIL]  TC-003-010 | 'Invalid login, please try again' not found in 'Skip to main content\nHome\nDashboard\nMy courses\nToggle search input\nPreferences\nChange password\nBarbara Gardner\nMessage\nChange password\nChange password\nUsername\nstudent\nCurrent password\nNew password\nThese passwords do not match\nNew password (again)\nThese passwords do not match\nLog out all other browser sessions\nRequired' : Expected error message was not found for test case: TC-003-010
+2026-05-05 23:05:06,102 [INFO] ====== WebDriver manager ======
+2026-05-05 23:05:06,667 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:05:06,920 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:05:07,178 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:05:08,233 [INFO] [START] TC-003-011 | user=student | expected='These passwords do not match'
+2026-05-05 23:05:15,971 [INFO] [PASS]  TC-003-011
+2026-05-05 23:07:06,305 [INFO] ====== WebDriver manager ======
+2026-05-05 23:07:06,877 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:07:07,365 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:07:07,603 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:07:08,597 [INFO] [START] TC-003-001 | user=student | expected='Required'
+2026-05-05 23:07:15,859 [INFO] [PASS]  TC-003-001
+2026-05-05 23:07:17,981 [INFO] ====== WebDriver manager ======
+2026-05-05 23:07:18,528 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:07:18,778 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:07:19,020 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:07:20,107 [INFO] [START] TC-003-002 | user=student | expected='Required'
+2026-05-05 23:07:27,547 [INFO] [PASS]  TC-003-002
+2026-05-05 23:07:29,636 [INFO] ====== WebDriver manager ======
+2026-05-05 23:07:30,235 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:07:30,506 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:07:30,788 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:07:31,839 [INFO] [START] TC-003-003 | user=student | expected='Required'
+2026-05-05 23:07:40,696 [INFO] [PASS]  TC-003-003
+2026-05-05 23:07:42,941 [INFO] ====== WebDriver manager ======
+2026-05-05 23:07:43,693 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:07:43,967 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:07:44,236 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:07:45,410 [INFO] [START] TC-003-004 | user=student | expected='These passwords do not match'
+2026-05-05 23:07:53,312 [INFO] [PASS]  TC-003-004
+2026-05-05 23:07:55,402 [INFO] ====== WebDriver manager ======
+2026-05-05 23:07:55,959 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:07:56,221 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:07:56,465 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:07:57,555 [INFO] [START] TC-003-005 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:08:06,929 [INFO] [PASS]  TC-003-005
+2026-05-05 23:08:09,021 [INFO] ====== WebDriver manager ======
+2026-05-05 23:08:09,570 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:08:09,789 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:08:10,020 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:08:11,082 [INFO] [START] TC-003-006 | user=student | expected='These passwords do not match'
+2026-05-05 23:08:18,754 [INFO] [PASS]  TC-003-006
+2026-05-05 23:08:20,857 [INFO] ====== WebDriver manager ======
+2026-05-05 23:08:21,621 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:08:21,889 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:08:22,136 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:08:23,206 [INFO] [START] TC-003-007 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:08:31,213 [INFO] [PASS]  TC-003-007
+2026-05-05 23:08:33,349 [INFO] ====== WebDriver manager ======
+2026-05-05 23:08:33,976 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:08:34,230 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:08:34,526 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:08:35,548 [INFO] [START] TC-003-008 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:08:43,566 [INFO] [PASS]  TC-003-008
+2026-05-05 23:08:45,731 [INFO] ====== WebDriver manager ======
+2026-05-05 23:08:46,307 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:08:46,564 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:08:46,811 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:08:47,812 [INFO] [START] TC-003-009 | user=student | expected='Required'
+2026-05-05 23:08:55,034 [INFO] [PASS]  TC-003-009
+2026-05-05 23:08:57,175 [INFO] ====== WebDriver manager ======
+2026-05-05 23:08:57,912 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:08:58,192 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:08:58,458 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:08:59,531 [INFO] [START] TC-003-010 | user=student | expected='These passwords do not match'
+2026-05-05 23:09:07,514 [INFO] [PASS]  TC-003-010
+2026-05-05 23:09:09,662 [INFO] ====== WebDriver manager ======
+2026-05-05 23:09:10,262 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:09:10,604 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:09:10,864 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:09:11,906 [INFO] [START] TC-003-011 | user=student | expected='These passwords do not match'
+2026-05-05 23:09:20,100 [INFO] [PASS]  TC-003-011
+2026-05-05 23:09:22,634 [INFO] ====== WebDriver manager ======
+2026-05-05 23:09:23,203 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:09:23,536 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:09:23,779 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:09:24,839 [INFO] [START] TC-003-012 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:09:32,539 [INFO] [PASS]  TC-003-012
+2026-05-05 23:09:34,626 [INFO] ====== WebDriver manager ======
+2026-05-05 23:09:35,183 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:09:35,448 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:09:35,727 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:09:36,746 [INFO] [START] TC-003-013 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:09:44,684 [INFO] [PASS]  TC-003-013
+2026-05-05 23:09:46,761 [INFO] ====== WebDriver manager ======
+2026-05-05 23:09:47,364 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:09:47,619 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:09:47,859 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:09:48,918 [INFO] [START] TC-003-014 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:09:56,818 [INFO] [PASS]  TC-003-014
+2026-05-05 23:09:58,910 [INFO] ====== WebDriver manager ======
+2026-05-05 23:09:59,465 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:09:59,749 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:09:59,997 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:10:01,066 [INFO] [START] TC-003-016 | user=student | expected='Required'
+2026-05-05 23:10:15,477 [INFO] [PASS]  TC-003-016
+2026-05-05 23:10:17,610 [INFO] ====== WebDriver manager ======
+2026-05-05 23:10:18,489 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:10:18,826 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:10:19,068 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:10:20,170 [INFO] [START] TC-003-017 | user=student | expected='Required'
+2026-05-05 23:10:28,181 [INFO] [PASS]  TC-003-017
+2026-05-05 23:10:30,819 [INFO] ====== WebDriver manager ======
+2026-05-05 23:10:31,387 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:10:31,733 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:10:31,966 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:10:33,038 [INFO] [START] TC-003-018 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:10:43,297 [ERROR] [FAIL]  TC-003-018 | 'Invalid login, please try again' not found in 'Home\nDashboard\nMy courses\nToggle search input\nPreferences\nChange password\nBarbara Gardner\nMessage\nChange password\nChange password\nUsername\nstudent\nCurrent password\nNew password\nRequired\nNew password (again)\nLog out all other browser sessions\nRequired' : Expected error message was not found for test case: TC-003-018
+2026-05-05 23:10:45,420 [INFO] ====== WebDriver manager ======
+2026-05-05 23:10:45,974 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:10:46,273 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:10:46,508 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:10:47,673 [INFO] [START] TC-003-019 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:10:55,392 [ERROR] [FAIL]  TC-003-019 | 'Invalid login, please try again' not found in 'Skip to main content\nHome\nDashboard\nMy courses\nToggle search input\nPreferences\nChange password\nBarbara Gardner\nMessage\nChange password\nChange password\nUsername\nstudent\nCurrent password\nNew password\nRequired\nNew password (again)\nLog out all other browser sessions\nRequired' : Expected error message was not found for test case: TC-003-019
+2026-05-05 23:10:57,476 [INFO] ====== WebDriver manager ======
+2026-05-05 23:10:58,046 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:10:58,560 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:10:58,802 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:10:59,855 [INFO] [START] TC-003-020 | user=student | expected='These passwords do not match'
+2026-05-05 23:11:09,163 [INFO] [PASS]  TC-003-020
+2026-05-05 23:11:11,259 [INFO] ====== WebDriver manager ======
+2026-05-05 23:11:11,845 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:11:12,130 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:11:12,384 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:11:13,436 [INFO] [START] TC-003-021 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:11:20,200 [ERROR] [FAIL]  TC-003-021 | 'Invalid login, please try again' not found in 'Home\nDashboard\nMy courses\nToggle search input\nPreferences\nChange password\nBarbara Gardner\nMessage\nChange password\nChange password\nUsername\nstudent\nCurrent password\nNew password\nNew password (again)\nRequired\nLog out all other browser sessions\nRequired' : Expected error message was not found for test case: TC-003-021
+2026-05-05 23:11:22,303 [INFO] ====== WebDriver manager ======
+2026-05-05 23:11:22,867 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:11:23,153 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:11:24,419 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:11:25,494 [INFO] [START] TC-003-022 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:11:33,239 [INFO] [PASS]  TC-003-022
+2026-05-05 23:11:35,340 [INFO] ====== WebDriver manager ======
+2026-05-05 23:11:35,899 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:11:36,206 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:11:36,450 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:11:37,511 [INFO] [START] TC-003-023 | user=student | expected='Required'
+2026-05-05 23:11:44,862 [INFO] [PASS]  TC-003-023
+2026-05-05 23:12:49,077 [INFO] ====== WebDriver manager ======
+2026-05-05 23:12:49,731 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:12:49,992 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:12:50,248 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:12:51,296 [INFO] [START] TC-003-001 | user=student | expected='Required'
+2026-05-05 23:12:58,668 [INFO] [PASS]  TC-003-001
+2026-05-05 23:13:00,803 [INFO] ====== WebDriver manager ======
+2026-05-05 23:13:01,602 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:13:01,899 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:13:02,168 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:13:02,778 [INFO] [START] TC-003-002 | user=student | expected='Required'
+2026-05-05 23:13:11,079 [INFO] [PASS]  TC-003-002
+2026-05-05 23:13:13,238 [INFO] ====== WebDriver manager ======
+2026-05-05 23:13:14,081 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:13:15,413 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:13:15,685 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:13:16,754 [INFO] [START] TC-003-003 | user=student | expected='Required'
+2026-05-05 23:13:25,485 [INFO] [PASS]  TC-003-003
+2026-05-05 23:13:27,649 [INFO] ====== WebDriver manager ======
+2026-05-05 23:13:28,427 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:13:28,678 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:13:28,958 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:13:30,068 [INFO] [START] TC-003-004 | user=student | expected='These passwords do not match'
+2026-05-05 23:13:39,748 [INFO] [PASS]  TC-003-004
+2026-05-05 23:13:41,935 [INFO] ====== WebDriver manager ======
+2026-05-05 23:13:42,618 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:13:42,947 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:13:43,279 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:13:43,884 [INFO] [START] TC-003-005 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:13:52,895 [INFO] [PASS]  TC-003-005
+2026-05-05 23:13:55,066 [INFO] ====== WebDriver manager ======
+2026-05-05 23:13:55,734 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:13:56,058 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:13:56,336 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:13:57,364 [INFO] [START] TC-003-006 | user=student | expected='These passwords do not match'
+2026-05-05 23:14:05,822 [INFO] [PASS]  TC-003-006
+2026-05-05 23:14:07,968 [INFO] ====== WebDriver manager ======
+2026-05-05 23:14:08,567 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:14:08,821 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:14:09,102 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:14:10,195 [INFO] [START] TC-003-007 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:14:18,717 [INFO] [PASS]  TC-003-007
+2026-05-05 23:14:20,853 [INFO] ====== WebDriver manager ======
+2026-05-05 23:14:21,457 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:14:21,707 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:14:21,935 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:14:23,029 [INFO] [START] TC-003-008 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:14:30,729 [INFO] [PASS]  TC-003-008
+2026-05-05 23:14:32,868 [INFO] ====== WebDriver manager ======
+2026-05-05 23:14:33,508 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:14:33,742 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:14:34,009 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:14:35,084 [INFO] [START] TC-003-009 | user=student | expected='Required'
+2026-05-05 23:14:42,607 [INFO] [PASS]  TC-003-009
+2026-05-05 23:14:44,751 [INFO] ====== WebDriver manager ======
+2026-05-05 23:14:45,419 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:14:45,670 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:14:45,910 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:14:46,994 [INFO] [START] TC-003-010 | user=student | expected='These passwords do not match'
+2026-05-05 23:14:54,787 [INFO] [PASS]  TC-003-010
+2026-05-05 23:14:56,873 [INFO] ====== WebDriver manager ======
+2026-05-05 23:14:57,455 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:14:57,808 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:14:58,088 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:14:59,132 [INFO] [START] TC-003-011 | user=student | expected='These passwords do not match'
+2026-05-05 23:15:08,903 [INFO] [PASS]  TC-003-011
+2026-05-05 23:15:10,973 [INFO] ====== WebDriver manager ======
+2026-05-05 23:15:11,546 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:15:11,797 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:15:12,051 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:15:13,117 [INFO] [START] TC-003-012 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:15:22,383 [INFO] [PASS]  TC-003-012
+2026-05-05 23:15:24,473 [INFO] ====== WebDriver manager ======
+2026-05-05 23:15:25,037 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:15:26,086 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:15:26,322 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:15:27,385 [INFO] [START] TC-003-013 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:15:34,770 [INFO] [PASS]  TC-003-013
+2026-05-05 23:15:36,863 [INFO] ====== WebDriver manager ======
+2026-05-05 23:15:37,423 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:15:37,675 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:15:37,930 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:15:39,008 [INFO] [START] TC-003-014 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:15:47,737 [INFO] [PASS]  TC-003-014
+2026-05-05 23:15:49,897 [INFO] ====== WebDriver manager ======
+2026-05-05 23:15:50,484 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:15:51,066 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:15:51,330 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:15:52,421 [INFO] [START] TC-003-016 | user=student | expected='Required'
+2026-05-05 23:15:59,743 [INFO] [PASS]  TC-003-016
+2026-05-05 23:16:01,906 [INFO] ====== WebDriver manager ======
+2026-05-05 23:16:02,469 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:16:02,714 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:16:03,259 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:16:04,401 [INFO] [START] TC-003-017 | user=student | expected='Required'
+2026-05-05 23:16:13,729 [INFO] [PASS]  TC-003-017
+2026-05-05 23:16:15,802 [INFO] ====== WebDriver manager ======
+2026-05-05 23:16:16,488 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:16:16,774 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:16:17,045 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:16:18,145 [INFO] [START] TC-003-018 | user=student | expected='Required'
+2026-05-05 23:16:25,355 [INFO] [PASS]  TC-003-018
+2026-05-05 23:16:27,449 [INFO] ====== WebDriver manager ======
+2026-05-05 23:16:28,067 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:16:28,352 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:16:28,605 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:16:29,657 [INFO] [START] TC-003-019 | user=student | expected='Required'
+2026-05-05 23:16:36,641 [INFO] [PASS]  TC-003-019
+2026-05-05 23:16:38,723 [INFO] ====== WebDriver manager ======
+2026-05-05 23:16:39,288 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:16:39,560 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:16:39,793 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:16:40,845 [INFO] [START] TC-003-020 | user=student | expected='These passwords do not match'
+2026-05-05 23:16:48,970 [INFO] [PASS]  TC-003-020
+2026-05-05 23:16:51,066 [INFO] ====== WebDriver manager ======
+2026-05-05 23:16:51,653 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:16:51,946 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:16:52,184 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:16:53,227 [INFO] [START] TC-003-021 | user=student | expected='Required'
+2026-05-05 23:17:00,222 [INFO] [PASS]  TC-003-021
+2026-05-05 23:17:02,328 [INFO] ====== WebDriver manager ======
+2026-05-05 23:17:02,914 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:17:03,196 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:17:03,425 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:17:04,485 [INFO] [START] TC-003-022 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:17:12,943 [INFO] [PASS]  TC-003-022
+2026-05-05 23:17:15,063 [INFO] ====== WebDriver manager ======
+2026-05-05 23:17:15,624 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:17:15,880 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:17:16,189 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:17:17,304 [INFO] [START] TC-003-023 | user=student | expected='Required'
+2026-05-05 23:17:24,468 [INFO] [PASS]  TC-003-023
+2026-05-05 23:18:23,282 [INFO] ====== WebDriver manager ======
+2026-05-05 23:18:23,871 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:18:24,127 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:18:24,419 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:18:25,501 [INFO] [START] TC-003-001 | user=student | expected='Required'
+2026-05-05 23:18:32,654 [INFO] [PASS]  TC-003-001
+2026-05-05 23:18:34,751 [INFO] ====== WebDriver manager ======
+2026-05-05 23:18:35,314 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:18:35,580 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:18:35,893 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:18:36,956 [INFO] [START] TC-003-002 | user=student | expected='Required'
+2026-05-05 23:18:44,081 [INFO] [PASS]  TC-003-002
+2026-05-05 23:18:46,180 [INFO] ====== WebDriver manager ======
+2026-05-05 23:18:46,753 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:18:47,076 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:18:47,328 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:18:48,390 [INFO] [START] TC-003-003 | user=student | expected='Required'
+2026-05-05 23:18:56,171 [INFO] [PASS]  TC-003-003
+2026-05-05 23:18:58,252 [INFO] ====== WebDriver manager ======
+2026-05-05 23:18:58,800 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:18:59,055 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:18:59,384 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:19:00,419 [INFO] [START] TC-003-004 | user=student | expected='These passwords do not match'
+2026-05-05 23:19:09,798 [INFO] [PASS]  TC-003-004
+2026-05-05 23:19:11,891 [INFO] ====== WebDriver manager ======
+2026-05-05 23:19:12,438 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:19:12,673 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:19:12,984 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:19:14,056 [INFO] [START] TC-003-005 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:19:22,441 [INFO] [PASS]  TC-003-005
+2026-05-05 23:19:24,534 [INFO] ====== WebDriver manager ======
+2026-05-05 23:19:25,068 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:19:25,364 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:19:25,603 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:19:26,640 [INFO] [START] TC-003-006 | user=student | expected='These passwords do not match'
+2026-05-05 23:19:34,052 [INFO] [PASS]  TC-003-006
+2026-05-05 23:19:36,129 [INFO] ====== WebDriver manager ======
+2026-05-05 23:19:36,671 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:19:36,906 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:19:37,188 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:19:38,181 [INFO] [START] TC-003-007 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:19:47,281 [INFO] [PASS]  TC-003-007
+2026-05-05 23:19:49,389 [INFO] ====== WebDriver manager ======
+2026-05-05 23:19:49,953 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:19:50,184 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:19:50,431 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:19:51,501 [INFO] [START] TC-003-008 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:19:59,244 [INFO] [PASS]  TC-003-008
+2026-05-05 23:20:01,355 [INFO] ====== WebDriver manager ======
+2026-05-05 23:20:01,912 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:20:02,140 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:20:02,532 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:20:03,561 [INFO] [START] TC-003-009 | user=student | expected='Required'
+2026-05-05 23:20:12,522 [INFO] [PASS]  TC-003-009
+2026-05-05 23:20:14,623 [INFO] ====== WebDriver manager ======
+2026-05-05 23:20:15,178 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:20:15,425 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:20:15,662 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:20:16,737 [INFO] [START] TC-003-010 | user=student | expected='These passwords do not match'
+2026-05-05 23:20:25,616 [INFO] [PASS]  TC-003-010
+2026-05-05 23:20:27,714 [INFO] ====== WebDriver manager ======
+2026-05-05 23:20:28,259 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:20:28,535 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:20:28,782 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:20:29,846 [INFO] [START] TC-003-011 | user=student | expected='These passwords do not match'
+2026-05-05 23:20:38,536 [INFO] [PASS]  TC-003-011
+2026-05-05 23:20:40,625 [INFO] ====== WebDriver manager ======
+2026-05-05 23:20:41,197 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:20:41,455 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:20:41,696 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:20:42,771 [INFO] [START] TC-003-012 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:20:51,054 [INFO] [PASS]  TC-003-012
+2026-05-05 23:20:53,158 [INFO] ====== WebDriver manager ======
+2026-05-05 23:20:53,706 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:20:53,977 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:20:54,228 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:20:55,277 [INFO] [START] TC-003-013 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:21:03,659 [INFO] [PASS]  TC-003-013
+2026-05-05 23:21:05,804 [INFO] ====== WebDriver manager ======
+2026-05-05 23:21:06,369 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:21:06,621 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:21:06,857 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:21:07,941 [INFO] [START] TC-003-014 | user=student | expected='Invalid login, please try again'
+2026-05-05 23:21:16,652 [INFO] [PASS]  TC-003-014
+2026-05-05 23:21:18,800 [INFO] ====== WebDriver manager ======
+2026-05-05 23:21:19,369 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:21:19,630 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:21:19,859 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:21:20,912 [INFO] [START] TC-003-015 | user=student | expected='Required'
+2026-05-05 23:21:29,188 [INFO] [PASS]  TC-003-015
+2026-05-05 23:21:31,267 [INFO] ====== WebDriver manager ======
+2026-05-05 23:21:31,808 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:21:32,060 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:21:32,333 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:21:33,425 [INFO] [START] TC-003-016 | user=student | expected='Required'

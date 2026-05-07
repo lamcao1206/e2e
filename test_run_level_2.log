@@ -1,0 +1,6 @@
+2026-05-05 23:21:47,344 [INFO] ====== WebDriver manager ======
+2026-05-05 23:21:47,959 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:21:54,686 [INFO] Get LATEST chromedriver version for google-chrome
+2026-05-05 23:21:56,041 [INFO] Driver [C:\Users\USER\.wdm\drivers\chromedriver\win64\147.0.7727.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-05 23:21:57,132 [INFO] [START] TC-003-001 | user=student | expected='Required'
+2026-05-05 23:22:43,852 [ERROR] [FAIL]  TC-003-001 | ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
